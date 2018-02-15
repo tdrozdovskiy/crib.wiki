@@ -3,5 +3,5 @@
 ## Eclipse
 ## GIT
 ## Code Style
-## Linux Kernel
+## [LInux Kernel](https://github.com/tdrozdovskiy/crib/wiki/Linux-kernel)
 ## Linux Drivers

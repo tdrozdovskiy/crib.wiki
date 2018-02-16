@@ -2,7 +2,7 @@
 ## [Linux Drivers](https://github.com/tdrozdovskiy/crib/wiki/Linux-Drivers)
 ## [C/C++](https://github.com/tdrozdovskiy/crib/wiki/C_CPP)
 ## [Tools](https://github.com/tdrozdovskiy/crib/wiki/Tools)
-## [Code Style]
-## [SW Design Patterns]
-## [Refactoring]
-## [Shell]
+## [Code Style](https://github.com/tdrozdovskiy/crib/wiki/Code-Style)
+## [SW Design Patterns](https://github.com/tdrozdovskiy/crib/wiki/SW-Design-Patterns)
+## [Refactoring](https://github.com/tdrozdovskiy/crib/wiki/Refactoring)
+## [Shell](https://github.com/tdrozdovskiy/crib/wiki/Shell)

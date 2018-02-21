@@ -16,6 +16,6 @@ $ git reset --hard HEAD^
 ```
 
 In case you published them, there is nothing else left but to make a commit that cancels a commit:
- sh```
+```sh
 $ git revert commit-sha1
 ```

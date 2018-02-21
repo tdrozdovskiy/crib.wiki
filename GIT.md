@@ -1,7 +1,7 @@
 ## Creating the new branch from base commit and switch to it  
 
 ```sh
-$ git checkout -b <name new branch> <base sha1-commit>  
+$ git checkout -b <name new branch> <base commit-sha1>  
 ```
 ## Cancelling the last commit
 

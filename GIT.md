@@ -1,3 +1,8 @@
+## Creating the new branch from base commit and switch to it  
+
+```sh
+$ git checkout -b <name new branch> <base sha1-commit>  
+```
 ## Cancelling the last commit
 
 The `--amend` allows you to add new changes to the last commit.

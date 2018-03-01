@@ -3,7 +3,7 @@
 1. There are a few tools that are necessary in order to build your own kernel(s).
 
 ```sh
-$ sudo apt-get install gcc make bc fakeroot dpkg-dev libncurses5-dev libssl-dev kernel-package
+$ sudo apt-get install gcc make bc fakeroot dpkg-dev libncurses5-dev libssl-dev kernel-package ccache
 ```
 ### Build and Install
 1. Clone the mainline kernel git tree: 

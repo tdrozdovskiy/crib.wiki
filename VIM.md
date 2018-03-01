@@ -1,5 +1,3 @@
-# Vim
-
 ## Install
 
 ```sh

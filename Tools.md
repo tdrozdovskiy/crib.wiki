@@ -5,6 +5,8 @@
 ## [Qemu](https://github.com/tdrozdovskiy/crib/wiki/Qemu)
 ###  
 ### [EA/UML](https://github.com/tdrozdovskiy/crib/wiki/EA)
-### [Bless](https://github.com/tdrozdovskiy/crib/wiki/Bless)
 ### [ELF-Editor](https://github.com/tdrozdovskiy/crib/wiki/Elf-editor)
 
+|**Tool**   | **Description** | **How to install** |
+|:--------- |:--------------- |:------------------ |
+| Bless     | HEX Editor      | sudo apt-get install bless | 

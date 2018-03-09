@@ -6,8 +6,8 @@
 | <Ctrl+a> | cursor to begin string    |
 | <Ctrl+e> | cursor to end string      |
 | <Ctrl+l> | clear screen              |
-| <Ctrl+t> | change place both symbols |
-| <Alt+t>  | change place both words   |
+| <Ctrl+t> | swap both symbols         |
+| <Alt+t>  | swap both words           |
 | <Alt+u>  | change word to upper case |
 | <Alt+l>  | change word to lower case |
 | <Ctrl+k> | cut end of string         |

@@ -15,3 +15,8 @@
 | <Ctrl+w> | cut previos word          |
 | <Alt+d>  | cut next word             |
 | <Ctrl+y> | put word from buffer      |
+
+Add user `tony` to `ftp` group
+```sh 
+# usermod -a -G ftp tony
+```

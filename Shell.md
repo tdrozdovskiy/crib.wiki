@@ -16,6 +16,7 @@
 | <Alt+d>  | cut next word             |
 | <Ctrl+y> | put word from buffer      |
 
+### How to add user to group 
 Add user `tony` to `ftp` group
 ```sh 
 # usermod -a -G ftp tony
